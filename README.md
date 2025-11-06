@@ -12,7 +12,7 @@ A visually stunning interactive Bevy application that simulates quantum wavefunc
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/Rayato159/quantum-hbd.git
 cd quantum-hbd
 
 # Run the application
